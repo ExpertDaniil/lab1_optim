@@ -1,0 +1,61 @@
+{
+  "variant": 13,
+  "seed": 10018,
+  "funding_mln_rub": 290,
+  "loss_budget_mln_rub": 8.5,
+  "branches": [
+    {
+      "name": "Ф1",
+      "demand_mln_rub": 104,
+      "income_rate": 0.112,
+      "loss_rate": 0.018
+    },
+    {
+      "name": "Ф2",
+      "demand_mln_rub": 89,
+      "income_rate": 0.115,
+      "loss_rate": 0.024
+    },
+    {
+      "name": "Ф3",
+      "demand_mln_rub": 124,
+      "income_rate": 0.11,
+      "loss_rate": 0.03
+    },
+    {
+      "name": "Ф4",
+      "demand_mln_rub": 80,
+      "income_rate": 0.096,
+      "loss_rate": 0.012
+    },
+    {
+      "name": "Ф5",
+      "demand_mln_rub": 108,
+      "income_rate": 0.134,
+      "loss_rate": 0.045
+    },
+    {
+      "name": "Ф6",
+      "demand_mln_rub": 85,
+      "income_rate": 0.142,
+      "loss_rate": 0.06
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Базовый",
+      "funding_factor": 1,
+      "loss_budget_factor": 1
+    },
+    {
+      "name": "Дефицитный",
+      "funding_factor": 0.8,
+      "loss_budget_factor": 1
+    },
+    {
+      "name": "Стрессовый",
+      "funding_factor": 0.8,
+      "loss_budget_factor": 0.7
+    }
+  ]
+}

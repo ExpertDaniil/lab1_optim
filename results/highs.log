@@ -1,0 +1,70 @@
+
+=== Базовый ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e-02, 1e+00]
+  Cost   [1e-01, 1e-01]
+  Bound  [8e+01, 1e+02]
+  RHS    [8e+00, 3e+02]
+Presolving model
+2 rows, 6 cols, 12 nonzeros  0s
+2 rows, 6 cols, 12 nonzeros  0s
+Presolve : Reductions: rows 2(-0); columns 6(-0); elements 12(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+          4    -3.4995904762e+01 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 4
+Objective value     : -3.4995904762e+01
+Relative P-D gap    :  2.0303596681e-16
+HiGHS run time      :          0.00
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+=== Дефицитный ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e-02, 1e+00]
+  Cost   [1e-01, 1e-01]
+  Bound  [8e+01, 1e+02]
+  RHS    [8e+00, 2e+02]
+Presolving model
+2 rows, 6 cols, 12 nonzeros  0s
+2 rows, 6 cols, 12 nonzeros  0s
+Presolve : Reductions: rows 2(-0); columns 6(-0); elements 12(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+          3    -2.9365714286e+01 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 3
+Objective value     : -2.9365714286e+01
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+
+=== Стрессовый ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e-02, 1e+00]
+  Cost   [1e-01, 1e-01]
+  Bound  [8e+01, 1e+02]
+  RHS    [6e+00, 2e+02]
+Presolving model
+2 rows, 6 cols, 12 nonzeros  0s
+2 rows, 6 cols, 12 nonzeros  0s
+Presolve : Reductions: rows 2(-0); columns 6(-0); elements 12(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Using EKK dual simplex solver - serial
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Ph1: 0(0) 0s
+          4    -2.7278190476e+01 Pr: 0(0) 0s
+Model status        : Optimal
+Simplex   iterations: 4
+Objective value     : -2.7278190476e+01
+Relative P-D gap    :  0.0000000000e+00
+HiGHS run time      :          0.00
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Независимая проверка проведена для каждого найденного оптимального плана.
